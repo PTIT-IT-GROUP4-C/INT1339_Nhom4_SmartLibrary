@@ -4,7 +4,7 @@
 #include <string>
 
 // Mot phieu muon: ai muon tai lieu nao, ngay muon, han tra, da tra chua.
-// Phan nay thuoc: Ho Gia Bao (chuc nang 3).
+// Phan 3.
 class Loan {
 private:
     std::string loanId;

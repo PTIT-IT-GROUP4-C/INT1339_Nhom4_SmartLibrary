@@ -1,7 +1,7 @@
 #include "LoanManager.h"
 #include <iostream>
 
-// TODO (Ho Gia Bao - chuc nang 3): cai dat quy trinh muon / tra,
+// TODO (Phần 3): cai dat quy trinh muon / tra,
 // kiem tra tai lieu con ban va thanh vien chua vuot gioi han muon.
 
 LoanManager::LoanManager() : nextLoanNumber(1) {}

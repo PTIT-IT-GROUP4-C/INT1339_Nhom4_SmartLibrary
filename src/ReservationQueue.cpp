@@ -1,7 +1,7 @@
 #include "ReservationQueue.h"
 #include <iostream>
 
-// TODO (Duong Ngoc Hoan - chuc nang 5): cai dat hang cho dat truoc cho tung tai lieu.
+// TODO (Phần 5): cai dat hang cho dat truoc cho tung tai lieu.
 
 ReservationQueue::ReservationQueue() {}
 

@@ -1,6 +1,6 @@
 #include "Book.h"
 
-// TODO (Thi Thanh Dat - chuc nang 1): cai dat lop Book.
+// TODO (Phần 1): cai dat lop Book.
 
 Book::Book() : AbstractLibraryResource(), publisher(""), publishYear(0), pageCount(0) {}
 

@@ -3,7 +3,7 @@
 
 #include "AbstractLibraryResource.h"
 
-// Sach giay. Phan nay thuoc: Thi Thanh Dat (chuc nang 1).
+// Sach giay. Phan 1.
 class Book : public AbstractLibraryResource {
 private:
     std::string publisher;  // nha xuat ban

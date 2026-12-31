@@ -1,6 +1,6 @@
 #include "AbstractLibraryResource.h"
 
-// TODO (Thi Thanh Dat - chuc nang 1): cai dat lop AbstractLibraryResource.
+// TODO (Phần 1): cai dat lop AbstractLibraryResource.
 // Hien tai chi la khung de project bien dich duoc.
 
 AbstractLibraryResource::AbstractLibraryResource()

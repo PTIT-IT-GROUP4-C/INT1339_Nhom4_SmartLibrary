@@ -2,7 +2,7 @@
 #include <iostream>
 #include <limits>
 
-// TODO (Vu Le Huy - menu chinh): hoan thien menu, menu con va kiem tra du lieu nhap.
+// TODO (Phần 6): hoan thien menu, menu con va kiem tra du lieu nhap.
 // Hien tai menu da chay duoc, moi muc goi toi phan khung cua chuc nang tuong ung.
 
 Menu::Menu() {}

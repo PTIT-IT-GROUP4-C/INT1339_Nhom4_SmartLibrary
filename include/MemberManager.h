@@ -6,7 +6,7 @@
 #include "AbstractMember.h"
 
 // Quan ly danh sach thanh vien.
-// Phan nay thuoc: Tran Hoang An (chuc nang 2).
+// Phan 2.
 class MemberManager {
 private:
     std::vector<AbstractMember*> members;

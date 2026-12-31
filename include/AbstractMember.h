@@ -5,7 +5,7 @@
 
 // Lop truu tuong cho thanh vien thu vien.
 // Cac lop con: StudentMember, FacultyMember.
-// Phan nay thuoc: Tran Hoang An (chuc nang 2).
+// Phan 2.
 class AbstractMember {
 protected:
     std::string id;       // ma thanh vien, vi du SV001

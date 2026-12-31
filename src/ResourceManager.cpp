@@ -1,7 +1,7 @@
 #include "ResourceManager.h"
 #include <iostream>
 
-// TODO (Thi Thanh Dat - chuc nang 1): cai dat lop ResourceManager.
+// TODO (Phần 1): cai dat lop ResourceManager.
 
 ResourceManager::ResourceManager() {}
 

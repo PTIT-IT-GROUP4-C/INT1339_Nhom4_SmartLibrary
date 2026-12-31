@@ -4,7 +4,7 @@
 #include "AbstractMember.h"
 
 // Thanh vien giang vien: duoc muon nhieu hon, thoi gian muon lau hon.
-// Phan nay thuoc: Tran Hoang An (chuc nang 2).
+// Phan 2.
 class FacultyMember : public AbstractMember {
 private:
     std::string department;  // khoa / bo mon

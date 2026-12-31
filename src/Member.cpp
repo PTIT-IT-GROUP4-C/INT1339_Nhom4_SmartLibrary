@@ -4,7 +4,7 @@
 #include "MemberManager.h"
 #include <iostream>
 
-// TODO (Tran Hoang An - chuc nang 2): cai dat AbstractMember, StudentMember,
+// TODO (Phần 2): cai dat AbstractMember, StudentMember,
 // FacultyMember va MemberManager. Hien tai chi la khung de project bien dich duoc.
 
 // ----- AbstractMember -----

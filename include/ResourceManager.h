@@ -6,7 +6,7 @@
 #include "AbstractLibraryResource.h"
 
 // Quan ly danh sach tai lieu (dung con tro lop cha de the hien da hinh).
-// Phan nay thuoc: Thi Thanh Dat (chuc nang 1).
+// Phan 1.
 class ResourceManager {
 private:
     std::vector<AbstractLibraryResource*> resources;

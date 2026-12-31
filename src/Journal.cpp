@@ -1,6 +1,6 @@
 #include "Journal.h"
 
-// TODO (Thi Thanh Dat - chuc nang 1): cai dat lop Journal.
+// TODO (Phần 1): cai dat lop Journal.
 
 Journal::Journal() : AbstractLibraryResource(), volume(0), issue(0), field("") {}
 

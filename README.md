@@ -2,19 +2,7 @@
 
 Đồ án giữa kỳ môn **INT1339** (GV: Hieu Le Ngoc). Đề tài 4: **Smart Library & Resource Management System**.
 
-Repo: https://github.com/thithanhdat-2007/INT1339_Nhom4_SmartLibrary
-
-## Thành viên nhóm 4
-
-| STT | Họ tên | Mã SV | GitHub |
-|---|---|---|---|
-| 1 | Trần Hoàng Ân | N26DTCN039 | (chưa có) |
-| 2 | Hồ Gia Bảo | N26DTCN040 | (chưa có) |
-| 3 | Thi Thành Đạt | N26DTCN041 | thithanhdat-2007 |
-| 4 | Trần Tiến Đạt | N26DTCN074 | (chưa có) |
-| 5 | Dương Ngọc Hoàn | N26DTCN044 | (chưa có) |
-| 6 | Vũ Lê Huy | N26DTCN046 | (chưa có) |
-| 7 | Cao Trần Tuấn Kiệt | N26DTCN050 | (chưa có) |
+Repo: https://github.com/PTIT-IT-GROUP4-C/INT1339_Nhom4_SmartLibrary
 
 ## 1. Đề tóm tắt
 
@@ -59,17 +47,19 @@ Nộp bài: 1 link repo vào dòng nhóm 4 trong sheet "Project". Repo đang đ�
 
 ## 2. Phân chia công việc
 
-| Thành viên | Phần việc | File phụ trách | Branch |
-|---|---|---|---|
-| **Thi Thành Đạt** | Lớp cơ sở `AbstractLibraryResource` + chức năng 1: Book, EBook, Journal, `ResourceManager` | `include/AbstractLibraryResource.h`, `Book.h`, `EBook.h`, `Journal.h`, `ResourceManager.h` và các file `.cpp` tương ứng | `feature/tai-lieu` |
-| **Trần Hoàng Ân** | Chức năng 2: `AbstractMember`, StudentMember, FacultyMember, `MemberManager` | `include/AbstractMember.h`, `StudentMember.h`, `FacultyMember.h`, `MemberManager.h`, `src/Member.cpp` | `feature/thanh-vien` |
-| **Hồ Gia Bảo** | Chức năng 3: mượn và trả, kiểm tra còn bản và giới hạn mượn | `include/Loan.h`, `LoanManager.h`, `src/Loan.cpp`, `src/LoanManager.cpp` | `feature/muon-tra` |
-| **Trần Tiến Đạt** | Chức năng 4: tính tiền phạt trễ hạn | `include/FineCalculator.h`, `src/FineCalculator.cpp` | `feature/tien-phat` |
-| **Dương Ngọc Hoàn** | Chức năng 5: hàng chờ đặt trước | `include/ReservationQueue.h`, `src/ReservationQueue.cpp` | `feature/dat-truoc` |
-| **Vũ Lê Huy** | Chức năng 6: tìm kiếm bằng `std::find_if` + menu chính | `include/SearchEngine.h`, `src/SearchEngine.cpp`, `include/Menu.h`, `src/Menu.cpp`, `main.cpp` | `feature/tim-kiem`, `feature/menu` |
-| **Cao Trần Tuấn Kiệt** | Chức năng 7: lưu / đọc file CSV, xuất báo cáo tồn kho | `include/FileStorage.h`, `src/FileStorage.cpp`, `data/*.csv` | `feature/luu-file` |
+Phân công cụ thể sẽ cập nhật khi nhóm đủ thành viên.
 
-Trong code, chỗ nào chưa làm đã có dòng `// TODO (...)` ghi tên người phụ trách. Khung hiện tại đã biên dịch và chạy được, mỗi mục menu sẽ báo "chưa được cài đặt" cho tới khi phần đó làm xong.
+| Phần | Nội dung | File liên quan | Branch gợi ý |
+|---|---|---|---|
+| **Phần 1** | Lớp cơ sở `AbstractLibraryResource` + chức năng 1: Book, EBook, Journal, `ResourceManager` | `include/AbstractLibraryResource.h`, `Book.h`, `EBook.h`, `Journal.h`, `ResourceManager.h` và các file `.cpp` tương ứng | `feature/tai-lieu` |
+| **Phần 2** | Chức năng 2: `AbstractMember`, StudentMember, FacultyMember, `MemberManager` | `include/AbstractMember.h`, `StudentMember.h`, `FacultyMember.h`, `MemberManager.h`, `src/Member.cpp` | `feature/thanh-vien` |
+| **Phần 3** | Chức năng 3: mượn và trả, kiểm tra còn bản và giới hạn mượn | `include/Loan.h`, `LoanManager.h`, `src/Loan.cpp`, `src/LoanManager.cpp` | `feature/muon-tra` |
+| **Phần 4** | Chức năng 4: tính tiền phạt trễ hạn | `include/FineCalculator.h`, `src/FineCalculator.cpp` | `feature/tien-phat` |
+| **Phần 5** | Chức năng 5: hàng chờ đặt trước | `include/ReservationQueue.h`, `src/ReservationQueue.cpp` | `feature/dat-truoc` |
+| **Phần 6** | Chức năng 6: tìm kiếm bằng `std::find_if` + menu chính | `include/SearchEngine.h`, `src/SearchEngine.cpp`, `include/Menu.h`, `src/Menu.cpp`, `main.cpp` | `feature/tim-kiem`, `feature/menu` |
+| **Phần 7** | Chức năng 7: lưu / đọc file CSV, xuất báo cáo tồn kho | `include/FileStorage.h`, `src/FileStorage.cpp`, `data/*.csv` | `feature/luu-file` |
+
+Trong code, chỗ nào chưa làm đã có dòng `// TODO (Phần N)` ghi phần nào phụ trách. Khung hiện tại đã biên dịch và chạy được, mỗi mục menu sẽ báo "chưa được cài đặt" cho tới khi phần đó làm xong.
 
 ## 3. Cấu trúc thư mục
 
@@ -87,14 +77,14 @@ INT1339_Nhom4_SmartLibrary/
 ## 4. Quy trình Git cho người mới (từng bước)
 
 ### Bước 0: Nhận lời mời vào repo
-1. Gửi **username GitHub** của bạn cho Đạt.
-2. Đạt sẽ mời bạn làm **collaborator** (quyền ghi) của repo.
-3. Kiểm tra **email** GitHub của bạn, hoặc mở https://github.com/notifications, tìm lời mời từ `thithanhdat-2007`.
+1. Gửi **username GitHub** của bạn vào nhóm Zalo của nhóm 4.
+2. Bạn sẽ được mời vào tổ chức `PTIT-IT-GROUP4-C` / repo với quyền ghi.
+3. Kiểm tra **email** GitHub của bạn, hoặc mở https://github.com/notifications, tìm lời mời vào `PTIT-IT-GROUP4-C` hoặc repo `INT1339_Nhom4_SmartLibrary`.
 4. Bấm **Accept invitation**. Từ giờ bạn push được lên repo.
 
 ### Bước 1: Tải repo về máy (chỉ làm 1 lần)
 ```bash
-git clone https://github.com/thithanhdat-2007/INT1339_Nhom4_SmartLibrary.git
+git clone https://github.com/PTIT-IT-GROUP4-C/INT1339_Nhom4_SmartLibrary.git
 cd INT1339_Nhom4_SmartLibrary
 ```
 

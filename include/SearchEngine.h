@@ -7,7 +7,7 @@
 
 // Tim kiem tai lieu theo ten, tac gia, ISBN hoac the loai.
 // Dung std::find_if voi dieu kien tim kiem.
-// Phan nay thuoc: Vu Le Huy (chuc nang 6).
+// Phan 6.
 class SearchEngine {
 public:
     SearchEngine();

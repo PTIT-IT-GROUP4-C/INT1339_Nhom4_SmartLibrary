@@ -8,7 +8,7 @@
 #include "ReservationQueue.h"
 
 // Doc / ghi toan bo du lieu ra file CSV va xuat bao cao ton kho.
-// Phan nay thuoc: Cao Tran Tuan Kiet (chuc nang 7).
+// Phan 7.
 class FileStorage {
 private:
     std::string dataFolder;  // thu muc chua file du lieu, mac dinh "data/"

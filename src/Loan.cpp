@@ -1,6 +1,6 @@
 #include "Loan.h"
 
-// TODO (Ho Gia Bao - chuc nang 3): cai dat lop Loan.
+// TODO (Phần 3): cai dat lop Loan.
 
 Loan::Loan()
     : loanId(""), memberId(""), resourceId(""), borrowDate(""), dueDate(""), returnDate(""), returned(false) {}

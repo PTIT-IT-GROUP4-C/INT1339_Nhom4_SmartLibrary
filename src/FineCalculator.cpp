@@ -1,7 +1,7 @@
 #include "FineCalculator.h"
 #include <iostream>
 
-// TODO (Tran Tien Dat - chuc nang 4): cai dat tinh so ngay tre va tien phat
+// TODO (Phần 4): cai dat tinh so ngay tre va tien phat
 // theo tung loai thanh vien (da hinh).
 
 FineCalculator::FineCalculator() {}

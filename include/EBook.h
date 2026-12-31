@@ -3,7 +3,7 @@
 
 #include "AbstractLibraryResource.h"
 
-// Sach dien tu. Phan nay thuoc: Thi Thanh Dat (chuc nang 1).
+// Sach dien tu. Phan 1.
 class EBook : public AbstractLibraryResource {
 private:
     std::string fileFormat;  // dinh dang file, vi du PDF, EPUB

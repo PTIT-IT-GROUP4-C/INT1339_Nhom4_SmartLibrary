@@ -1,6 +1,6 @@
 #include "EBook.h"
 
-// TODO (Thi Thanh Dat - chuc nang 1): cai dat lop EBook.
+// TODO (Phần 1): cai dat lop EBook.
 
 EBook::EBook() : AbstractLibraryResource(), fileFormat(""), fileSizeMB(0), downloadUrl("") {}
 
