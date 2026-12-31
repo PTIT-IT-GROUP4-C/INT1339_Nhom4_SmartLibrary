@@ -1,0 +1,4 @@
+type,id,name,email,extra
+Student,SV001,Nguyen Van An,an.nguyen@example.com,D26TXCN03-N
+Student,SV002,Tran Thi Binh,binh.tran@example.com,D26TXCN03-N
+Faculty,GV001,Le Van Cuong,cuong.le@example.com,Khoa Cong nghe thong tin

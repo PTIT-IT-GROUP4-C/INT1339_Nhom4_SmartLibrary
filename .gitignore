@@ -1,0 +1,16 @@
+# File bien dich
+*.exe
+*.o
+*.obj
+*.out
+library
+library.exe
+build/
+
+# File tam cua IDE
+.vscode/
+.idea/
+*.user
+
+# Bao cao xuat ra khi chay
+data/inventory_report.txt

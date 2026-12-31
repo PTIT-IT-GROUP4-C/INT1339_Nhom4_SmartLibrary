@@ -1,0 +1,3 @@
+loanId,memberId,resourceId,borrowDate,dueDate,returnDate,returned
+L001,SV001,B001,2026-12-01,2026-12-15,,0
+L002,GV001,J001,2026-12-10,2027-01-10,2026-12-20,1

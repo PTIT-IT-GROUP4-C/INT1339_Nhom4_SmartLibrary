@@ -1,0 +1,7 @@
+type,id,title,author,isbn,genre,totalCopies,availableCopies,extra1,extra2,extra3
+Book,B001,Lap trinh C++ co ban,Nguyen Van A,978-604-1-0001,Lap trinh,5,5,NXB Giao duc,2021,320
+Book,B002,Cau truc du lieu va giai thuat,Tran Van B,978-604-1-0002,Lap trinh,3,3,NXB Khoa hoc,2020,410
+EBook,E001,Huong dan thiet ke web,Le Thi C,978-604-1-0003,Web,10,10,PDF,12.5,https://thuvien.example/e001
+EBook,E002,Nhap mon tri tue nhan tao,Pham Van D,978-604-1-0004,AI,8,8,EPUB,6.2,https://thuvien.example/e002
+Journal,J001,Tap chi Khoa hoc May tinh,Hoi Tin hoc,978-604-1-0005,Nghien cuu,2,2,15,3,Cong nghe thong tin
+Journal,J002,Tap chi Cong nghe Phan mem,Hoi Phan mem,978-604-1-0006,Nghien cuu,4,4,9,1,Ky thuat phan mem
