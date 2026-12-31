@@ -19,6 +19,7 @@ public:
     AbstractLibraryResource* findById(const std::string& id) const;
     void displayAll() const;
     int getCount() const;
+    int countByType(const std::string& type) const;  // dem so tai lieu theo loai
     const std::vector<AbstractLibraryResource*>& getResources() const;
 
     // Tao san vai tai lieu mau de chay thu khi chua co chuc nang doc file

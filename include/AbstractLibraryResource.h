@@ -16,6 +16,9 @@ protected:
     int totalCopies;       // tong so ban
     int availableCopies;   // so ban con trong thu vien
 
+    // In cac thong tin chung cua tai lieu, lop con goi lai khi display()
+    void displayCommonInfo() const;
+
 public:
     AbstractLibraryResource();
     AbstractLibraryResource(const std::string& id, const std::string& title,
