@@ -7,7 +7,7 @@
 
 // Hang cho dat truoc: moi tai lieu (theo ma) co mot hang doi thanh vien dang cho.
 // Ai dat truoc thi duoc muon truoc (FIFO).
-// Phan nay thuoc: Duong Ngoc Hoan (chuc nang 5).
+// Phan 5.
 class ReservationQueue {
 private:
     std::map<std::string, std::queue<std::string> > waitingLists;  // ma tai lieu -> hang doi ma thanh vien

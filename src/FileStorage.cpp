@@ -2,7 +2,7 @@
 #include <fstream>
 #include <iostream>
 
-// TODO (Cao Tran Tuan Kiet - chuc nang 7): cai dat doc / ghi file CSV
+// TODO (Phần 7): cai dat doc / ghi file CSV
 // (resources.csv, members.csv, loans.csv, reservations.csv) va xuat bao cao ton kho.
 
 FileStorage::FileStorage() : dataFolder("data/") {}

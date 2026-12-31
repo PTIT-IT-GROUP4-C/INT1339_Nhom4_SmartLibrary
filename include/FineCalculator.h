@@ -6,7 +6,7 @@
 
 // Tinh tien phat tre han. Dung da hinh: moi loai thanh vien co muc phat rieng
 // thong qua getFineRatePerDay().
-// Phan nay thuoc: Tran Tien Dat (chuc nang 4).
+// Phan 4.
 class FineCalculator {
 public:
     FineCalculator();

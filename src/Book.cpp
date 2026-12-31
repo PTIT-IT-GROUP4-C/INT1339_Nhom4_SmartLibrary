@@ -1,7 +1,7 @@
 #include "Book.h"
 #include <iostream>
 
-// Thi Thanh Dat - chuc nang 1: cai dat lop Book (sach giay).
+// Phan 1: cai dat lop Book (sach giay).
 
 Book::Book() : AbstractLibraryResource(), publisher(""), publishYear(0), pageCount(0) {}
 

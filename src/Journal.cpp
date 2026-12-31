@@ -1,7 +1,7 @@
 #include "Journal.h"
 #include <iostream>
 
-// Thi Thanh Dat - chuc nang 1: cai dat lop Journal (tap chi hoc thuat).
+// Phan 1: cai dat lop Journal (tap chi hoc thuat).
 
 Journal::Journal() : AbstractLibraryResource(), volume(0), issue(0), field("") {}
 

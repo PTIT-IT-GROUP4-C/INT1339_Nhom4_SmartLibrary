@@ -4,7 +4,7 @@
 #include "Journal.h"
 #include <iostream>
 
-// Thi Thanh Dat - chuc nang 1: quan ly danh sach tai lieu.
+// Phan 1: quan ly danh sach tai lieu.
 
 ResourceManager::ResourceManager() {}
 

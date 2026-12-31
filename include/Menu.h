@@ -11,7 +11,7 @@
 #include "FileStorage.h"
 
 // Menu console cua chuong trinh.
-// Phan nay thuoc: Vu Le Huy (menu chinh).
+// Phan 6 (menu chinh).
 class Menu {
 private:
     ResourceManager resourceManager;

@@ -3,7 +3,7 @@
 
 #include "AbstractLibraryResource.h"
 
-// Tap chi hoc thuat. Phan nay thuoc: Thi Thanh Dat (chuc nang 1).
+// Tap chi hoc thuat. Phan 1.
 class Journal : public AbstractLibraryResource {
 private:
     int volume;             // tap (volume)

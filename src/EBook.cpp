@@ -2,7 +2,7 @@
 #include <iostream>
 #include <iomanip>
 
-// Thi Thanh Dat - chuc nang 1: cai dat lop EBook (sach dien tu).
+// Phan 1: cai dat lop EBook (sach dien tu).
 
 EBook::EBook() : AbstractLibraryResource(), fileFormat(""), fileSizeMB(0), downloadUrl("") {}
 

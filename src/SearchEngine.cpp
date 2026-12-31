@@ -2,7 +2,7 @@
 #include <algorithm>
 #include <iostream>
 
-// TODO (Vu Le Huy - chuc nang 6): cai dat tim kiem bang std::find_if.
+// TODO (Phần 6): cai dat tim kiem bang std::find_if.
 
 SearchEngine::SearchEngine() {}
 

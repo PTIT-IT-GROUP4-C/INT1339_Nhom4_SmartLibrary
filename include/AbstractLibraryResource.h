@@ -5,7 +5,7 @@
 
 // Lop truu tuong cho moi loai tai lieu trong thu vien.
 // Cac lop con: Book, EBook, Journal.
-// Phan nay thuoc: Thi Thanh Dat (chuc nang 1).
+// Phan 1.
 class AbstractLibraryResource {
 protected:
     std::string id;        // ma tai lieu, vi du B001

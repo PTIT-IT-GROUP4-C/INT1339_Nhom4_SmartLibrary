@@ -2,7 +2,7 @@
 #include <iostream>
 #include <iomanip>
 
-// Thi Thanh Dat - chuc nang 1: cai dat lop AbstractLibraryResource.
+// Phan 1: cai dat lop AbstractLibraryResource.
 
 AbstractLibraryResource::AbstractLibraryResource()
     : id(""), title(""), author(""), isbn(""), genre(""), totalCopies(0), availableCopies(0) {}

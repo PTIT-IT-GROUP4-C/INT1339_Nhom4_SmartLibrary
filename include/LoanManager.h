@@ -8,7 +8,7 @@
 #include "MemberManager.h"
 
 // Xu ly nghiep vu muon / tra.
-// Phan nay thuoc: Ho Gia Bao (chuc nang 3).
+// Phan 3.
 class LoanManager {
 private:
     std::vector<Loan> loans;
