@@ -13,6 +13,9 @@ protected:
     std::string email;
     int borrowedCount;    // so tai lieu dang muon
 
+    // In cac thong tin chung cua thanh vien, lop con goi lai khi display()
+    void displayCommonInfo() const;
+
 public:
     AbstractMember();
     AbstractMember(const std::string& id, const std::string& name, const std::string& email);
@@ -24,12 +27,16 @@ public:
     virtual double getFineRatePerDay() const = 0;  // tien phat moi ngay tre
     virtual void display() const = 0;
 
+    // Thoi han muon toi da moi phieu (ngay), co the ghi de o lop con
+    virtual int getLoanDurationDays() const;
+
     std::string getId() const;
     std::string getName() const;
     std::string getEmail() const;
     int getBorrowedCount() const;
     void setName(const std::string& name);
     void setEmail(const std::string& email);
+    void setBorrowedCount(int borrowedCount);
 
     bool canBorrowMore() const;
     void increaseBorrowed();

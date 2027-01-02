@@ -99,6 +99,7 @@ void Menu::handleFileMenu() {
 
 void Menu::run() {
     resourceManager.loadSampleData();
+    memberManager.loadSampleData();
     int choice;
     do {
         showMainMenu();

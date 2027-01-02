@@ -17,6 +17,7 @@ public:
     std::string getType() const override;
     int getBorrowLimit() const override;
     double getFineRatePerDay() const override;
+    int getLoanDurationDays() const override;
     void display() const override;
 
     std::string getClassName() const;
